@@ -107,7 +107,7 @@ export default function Index() {
       <section className="container mx-auto px-4 py-20 text-center">
         <div className="max-w-4xl mx-auto space-y-8">
           <Badge variant="secondary" className="px-4 py-2 text-sm">
-            🌍 {t.inclusive} • 🤖 AI-Powered • 🔒 {t.secure}
+            🌍 {t.inclusive} Experience the best{t.secure}
           </Badge>
           <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 bg-clip-text text-transparent leading-tight">
             {t.title}
